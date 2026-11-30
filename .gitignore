@@ -13,3 +13,12 @@ typechain-types/
 ~$*
 21314777_XIE_Qinyan_CSIT5760_FinalProject/
 21314777_XIE_Qinyan_CSIT5760_FinalProject.zip
+
+# Course templates / proposal materials kept locally only
+CSIT5760_Final_Project_Report_Template.docx
+CSIT5760_Product_Traceability_Project_Proposal.docx
+CSIT5760_Project_Guideline.pdf
+XIE_Qinyan_CSIT5760_Project_Proposal.pdf
+report-draft.md
+scripts/fill_report.py
+scripts/package-submission.ps1

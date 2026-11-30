@@ -1,0 +1,15 @@
+node_modules/
+cache/
+artifacts/
+coverage/
+coverage.json
+typechain/
+typechain-types/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+~$*
+21314777_XIE_Qinyan_CSIT5760_FinalProject/
+21314777_XIE_Qinyan_CSIT5760_FinalProject.zip

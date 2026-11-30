@@ -1,0 +1,12 @@
+{
+  "name": "Organic Green Tea",
+  "batch": "BATCH-2026-001",
+  "sku": "TEA-OG-500G",
+  "origin": "Hangzhou",
+  "manufacturer": "Demo Tea Co.",
+  "manufacturedAt": "2026-11-01",
+  "description": "Synthetic demo metadata for CSIT5760. No real commercial or personal data.",
+  "documents": [
+    "ipfs://bafybeigdemocidplaceholder0001/coa.pdf"
+  ]
+}

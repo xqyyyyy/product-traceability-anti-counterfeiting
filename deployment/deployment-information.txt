@@ -1,0 +1,20 @@
+network: sepolia
+chainId: 11155111
+contractName: ProductTraceability
+contractAddress: 0xC95a80d0ED1a8eC8dd2327D945848eFD958dCd97
+deployer: 0x6DA6cBE1AC322bBca863739CEE1271D287c64278
+deploymentTxHash: 0x957ae14c174687ec49069664a0b249d80780ef33993d1eaa1cfa03193e13bb6c
+deploymentBlock: 12241154
+compiler: 0.8.24
+optimizer: {"enabled":true,"runs":200}
+evmVersion: cancun
+openzeppelinContracts: 5.1.0
+deploymentTool: Hardhat
+deployedAt: 2026-11-30T04:02:38.979Z
+constructorArgs: ["0x6DA6cBE1AC322bBca863739CEE1271D287c64278"]
+etherscanUrl: https://sepolia.etherscan.io/address/0xC95a80d0ED1a8eC8dd2327D945848eFD958dCd97
+verifiedUrl: https://sepolia.etherscan.io/address/0xC95a80d0ED1a8eC8dd2327D945848eFD958dCd97#code
+verificationStatus: Exact Match (verified)
+
+Verification command:
+npx hardhat verify --network sepolia 0xC95a80d0ED1a8eC8dd2327D945848eFD958dCd97 0x6DA6cBE1AC322bBca863739CEE1271D287c64278

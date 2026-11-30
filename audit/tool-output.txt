@@ -1,0 +1,22 @@
+Tool: Hardhat compile/test + manual security review
+Date: 2026-11-30
+Compiler: Solidity 0.8.24 (optimizer enabled, 200 runs, EVM cancun)
+
+Automated test suite:
+- Command: npx hardhat test
+- Result: 14 passing (positive / negative / boundary / state-transition)
+
+Static analysis note:
+- Remix Analyzer / Slither were considered. Primary evidence for this submission is
+  the Hardhat suite plus the documented manual review in security-report.md.
+- No payable functions / Ether transfer paths exist, so classic reentrancy sinks
+  are absent by design.
+- AccessControlUnauthorizedAccount, ProductAlreadyExists, EmptyProductId,
+  InvalidMetadataHash, InvalidStatusTransition, and ProductNotFound custom errors
+  were exercised by negative/boundary/state tests.
+
+Interpretation:
+- No high-severity implementation findings requiring code changes before Sepolia
+  deployment.
+- Residual accepted risks: source-data honesty (F-01), unbounded history (F-02),
+  admin key concentration (F-03), informational timestamps (F-04).
